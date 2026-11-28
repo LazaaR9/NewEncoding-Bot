@@ -1,7 +1,7 @@
 # Required
 setuptools
-hydrogram @ https://github.com/hydrogram/hydrogram/archive/dev.zip
-TgCrypto
+pyrofork
+Tgcrypto-pyrofork
 python-dotenv
 hachoir
 beautifulsoup4
